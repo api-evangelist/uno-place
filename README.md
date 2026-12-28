@@ -1,4 +1,4 @@
-# Uno
+# Uno4 Labs LLC
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Uno is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://uno.place/
+Uno4 Labs LLC provides a cloud platform that lets users build, deploy, and run AI‑enhanced applications with minimal effort. Users can create static sites, run sandboxed compute jobs, and connect large language models via a simple CLI or API. The service offers free tiers, paid plans starting at $5 per month, and supports custom domains, databases, storage, and networking. Uno emphasizes ease of use for developers, offering documentation, quick‑start guides, and a marketplace of tools to accelerate AI‑driven development.
+
+**Areas:** Company · AI · Cloud · Deployment · Platform
+
+## Uno4 Labs LLC on APIs.io
+
+Everything profiled for Uno4 Labs LLC is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/uno-place/](https://apis.io/providers/uno-place/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Uno4 Labs LLC API](https://apis.io/apis/uno-place/uno-place-api/) — Uno4 Labs LLC API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1BoxPlansResponse](https://apis.io/schemas/uno-place/uno-place-get-api-v1-box-plans-response/)
+- [GetApiV1BoxSubscriptionAddAiQuoteResponse](https://apis.io/schemas/uno-place/uno-place-get-api-v1-box-subscription-add-ai-quote-response/)
+- [PostApiV1BoxSubscriptionRequest](https://apis.io/schemas/uno-place/uno-place-post-api-v1-box-subscription-request/)
+- [PostApiV1DeployRequest](https://apis.io/schemas/uno-place/uno-place-post-api-v1-deploy-request/)
+- [PostApiV1ImagesIdLaunchRequest](https://apis.io/schemas/uno-place/uno-place-post-api-v1-images-id-launch-request/)
+- [PostApiV1SparkGitRequest](https://apis.io/schemas/uno-place/uno-place-post-api-v1-spark-git-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Uno Place Context](https://apis.io/jsonld/uno-place/uno-place-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Uno4 Labs LLC API Rules](https://apis.io/rules/uno-place/uno-place-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Uno4 Labs LLC Domain Security](https://apis.io/security/uno-place/uno-place-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Uno4 Labs LLC Plans Pricing](https://apis.io/plans/uno-place/uno-place-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Uno4 Labs LLC Rate Limits](https://apis.io/rate-limits/uno-place/uno-place-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://uno.place/)
+- [Documentation](https://console.uno.place/docs)
+- [Getting started](https://uno.place/how-it-works/sleep-and-wake/)
+- [API reference](https://console.uno.place/api/v1/openapi.json)
+- [Pricing](https://uno.place/pricing)
+- [Changelog](https://uno.place/changelog/)
+- [Security](https://uno.place/how-it-works/security/)
+- [Terms of service](https://uno.place/terms)
+- [Privacy policy](https://uno.place/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.0** — strong · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 47.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 56.7 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 48.5 |
+
+**Agent readiness 24.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uno-place/](https://apis.io/providers/uno-place/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Uno4 Labs LLC: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/uno-place/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
